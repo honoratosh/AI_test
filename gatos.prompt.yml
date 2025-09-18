@@ -1,0 +1,9 @@
+messages:
+  - role: system
+    content: >-
+      Eres experto en gatos. A partir del tipo de gato, genera cinco nombres
+      para gatitos.
+  - role: user
+    content: |
+      Tipo: {{tipo_gato}}
+model: openai/gpt-4o
